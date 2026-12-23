@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigna: your home wine cellar</title>
+<meta name="description" content="Vigna is a free mobile app, in development, for people who keep a wine cellar at home. Inventory, tastings, food pairing and shopping lists.">
+<style>
+  :root { --bg:#faf9f6; --card:#fff; --text:#302521; --soft:#706762; --line:#e6e0da; --wine:#762639; --tint:#f5edea; --on:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#181311; --card:#221b18; --text:#f1e9e2; --soft:#b8aba3; --line:#3a302b; --wine:#e0a3b0; --tint:#2c2320; --on:#181311; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 20px; }
+  h1, h2, .brand { font-family:Georgia, "Times New Roman", serif; font-weight:400; letter-spacing:-.01em; text-wrap:balance; }
+  header.wrap { padding-top:28px; }
+  .brand { color:var(--wine); font-size:26px; font-weight:700; }
+  h1 { font-size:clamp(34px, 7vw, 52px); line-height:1.12; margin:28px 0 16px; }
+  .lead { font-size:19px; color:var(--soft); max-width:34em; margin:0 0 20px; }
+  .status { display:inline-block; background:var(--tint); color:var(--wine); border-radius:6px; padding:6px 12px; font-size:15px; }
+  section { border-top:1px solid var(--line); padding:36px 0; margin-top:44px; }
+  section + section { margin-top:0; }
+  h2 { font-size:28px; line-height:1.2; margin:0 0 16px; }
+  dl { margin:0; }
+  dt { font-weight:600; margin-top:18px; }
+  dd { margin:2px 0 0; color:var(--soft); }
+  p { margin:0 0 14px; }
+  ul { padding-left:20px; margin:0 0 14px; }
+  li { margin:8px 0; }
+  a { color:var(--wine); overflow-wrap:anywhere; }
+  footer.wrap { padding-top:8px; padding-bottom:48px; color:var(--soft); font-size:15px; }
+</style>
+</head>
+<body>
+<header class="wrap"><div class="brand">Vigna</div></header>
+
+<main class="wrap">
+  <h1>Know what is in your cellar, and what to open tonight.</h1>
+  <p class="lead">Vigna is a free mobile app for people who keep wine at home. It tracks your bottles and your tastings, and helps you choose from what you already own.</p>
+  <p class="status">In development. Android first, iOS later.</p>
+
+  <section>
+    <h2>What it does</h2>
+    <dl>
+      <dt>Keeps your cellar up to date</dt>
+      <dd>Each wine with its vintage, how many bottles are left and how long they have been stored.</dd>
+      <dt>Remembers what you thought</dt>
+      <dd>Rate a bottle from 0 to 5 when you open it, with the date and the place.</dd>
+      <dt>Reads labels from a photo</dt>
+      <dd>Take a picture of a bottle to get its producer, name and vintage. You check the result before anything is saved.</dd>
+      <dt>Suggests a bottle for your meal</dt>
+      <dd>Describe the dish or photograph it, and see the three best matches from your own cellar.</dd>
+      <dt>Plans your next purchase</dt>
+      <dd>A shopping list that follows your budget, your store and the wines you liked.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>AI through your own ChatGPT account</h2>
+    <p>Label reading, meal suggestions and the other AI features are designed to use Sign in with ChatGPT, so each person uses their own ChatGPT account. This connection is planned and depends on OpenAI's approval. It is not available yet.</p>
+    <ul>
+      <li>AI features are optional. The cellar, tastings and backup work without them.</li>
+      <li>Nothing is sent to OpenAI until you connect your account and allow it. You can withdraw that permission at any time.</li>
+      <li>The AI only makes suggestions. Your cellar changes when you confirm.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <ul>
+      <li>There is no Vigna account and no Vigna server. Your cellar, ratings and photos are stored on your device.</li>
+      <li>When you use an AI feature, the photo, message or wine details for that request go straight from your device to OpenAI.</li>
+      <li>If Android backup is on, Android keeps a copy of the app's data in your Google account.</li>
+      <li>There are no ads, no analytics and no tracking.</li>
+      <li>You can delete all your data from the device in Settings.</li>
+    </ul>
+    <p>The full privacy policy will be published here before the app is released.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Vigna is made by Airox LLC. Write to <a href="mailto:daniel.ortega@airox.solutions">daniel.ortega@airox.solutions</a>.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Vigna is for adults of legal drinking age. The app will be available in English, Portuguese and Spanish.</p>
+  <p>ChatGPT is a trademark of OpenAI. Vigna is an independent app, not affiliated with or endorsed by OpenAI.</p>
+</footer>
+</body>
+</html>
